@@ -1,0 +1,20 @@
+{
+  "id": "theme-rex",
+  "name": "Rex theme",
+  "version": "1.0.0",
+  "minAtomdVersion": "1.7.0",
+  "description": "Rex: the terminal's own look, a light grey window with rounded page cards.",
+  "author": "atomd",
+  "api": 1,
+  "contributes": {
+    "themes": [
+      {
+        "id": "rex",
+        "name": "Rex",
+        "path": "themes/rex.json"
+      }
+    ]
+  },
+  "icon": "icon.svg",
+  "repo": "ryzencool/atomd-theme-rex"
+}

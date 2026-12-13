@@ -1,0 +1,49 @@
+{
+  "atomdTheme": 2,
+  "cssVars": {
+    "theme": {
+      "surface-sidebar": "transparent",
+      "seam-sidebar": "transparent",
+      "seam-tabbar": "transparent",
+      "seam-split": "transparent",
+      "tab-place": "window",
+      "page-inset": "8px",
+      "pane-gap": "8px",
+      "pane-radius": "12px",
+      "page-radius": "12px",
+      "tab-height": "28px",
+      "tab-radius": "8px",
+      "tab-active": "var(--surface-page)",
+      "radius": "0.625rem",
+      "font-sans": "-apple-system"
+    },
+    "light": {
+      "background": "#ffffff",
+      "foreground": "#202328",
+      "primary": "#2f6fed",
+      "border": "#e5e6e7",
+      "surface-window": "#f9f9f9",
+      "surface-page": "#ffffff",
+      "pane-edge": "#dddddf",
+      "page-edge": "#dddddf",
+      "sidebar-selected": "#ffffff",
+      "sidebar-accent": "#f0f0f1",
+      "selected-edge": "#e2e3e5",
+      "tab-hover": "#f0f0f1"
+    },
+    "dark": {
+      "background": "#1f2023",
+      "foreground": "#e6e7e9",
+      "primary": "#6a9bff",
+      "border": "#303236",
+      "surface-window": "#161719",
+      "surface-page": "#1f2023",
+      "pane-edge": "#2e3034",
+      "page-edge": "#2e3034",
+      "sidebar-selected": "#26282b",
+      "sidebar-accent": "#1e1f22",
+      "selected-edge": "#34363a",
+      "tab-hover": "#1e1f22"
+    }
+  }
+}
