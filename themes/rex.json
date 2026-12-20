@@ -11,11 +11,15 @@
       "pane-gap": "8px",
       "pane-radius": "12px",
       "page-radius": "12px",
-      "tab-height": "28px",
-      "tab-radius": "8px",
+      "tab-height": "26px",
+      "tab-radius": "13px",
       "tab-active": "var(--surface-page)",
       "radius": "0.625rem",
-      "font-sans": "-apple-system"
+      "font-sans": "-apple-system",
+      "tab-gap": "3px",
+      "tab-track": "color-mix(in srgb, var(--foreground) 5%, transparent)",
+      "tab-hover": "color-mix(in srgb, var(--foreground) 7%, transparent)",
+      "tab-divider": "color-mix(in srgb, var(--foreground) 14%, transparent)"
     },
     "light": {
       "background": "#ffffff",
@@ -29,7 +33,7 @@
       "sidebar-selected": "#ffffff",
       "sidebar-accent": "#f0f0f1",
       "selected-edge": "#e2e3e5",
-      "tab-hover": "#f0f0f1"
+      "shadow-tab": "0 1px 2px 0 color-mix(in srgb, var(--popover-shadow) 10%, transparent), 0 2px 6px -2px color-mix(in srgb, var(--popover-shadow) 10%, transparent)"
     },
     "dark": {
       "background": "#1f2023",
@@ -43,7 +47,10 @@
       "sidebar-selected": "#26282b",
       "sidebar-accent": "#1e1f22",
       "selected-edge": "#34363a",
-      "tab-hover": "#1e1f22"
+      "shadow-tab": "0 1px 2px 0 color-mix(in srgb, var(--popover-shadow) 40%, transparent)",
+      "tab-active": "#33353a",
+      "tab-track": "color-mix(in srgb, var(--foreground) 6%, transparent)",
+      "tab-hover": "color-mix(in srgb, var(--foreground) 8%, transparent)"
     }
   }
 }

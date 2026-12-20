@@ -1,7 +1,7 @@
 {
   "id": "theme-rex",
   "name": "Rex theme",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "minAtomdVersion": "1.7.0",
   "description": "Rex: the terminal's own look, a light grey window with rounded page cards.",
   "author": "atomd",
