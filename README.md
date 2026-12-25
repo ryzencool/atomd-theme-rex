@@ -1,6 +1,8 @@
 # Rex for atomd
 
-Rex: the terminal's own look, a light grey window with rounded page cards.
+[简体中文](README.zh-CN.md)
+
+Rex: the terminal's own look, a frosted window with rounded page cards.
 
 ![Rex, light](previews/light.png)
 

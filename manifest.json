@@ -1,9 +1,17 @@
 {
   "id": "theme-rex",
-  "name": "Rex theme",
-  "version": "1.1.0",
+  "name": {
+    "en": "Rex theme",
+    "zh-CN": "Rex 主题",
+    "zh-TW": "Rex 主題"
+  },
+  "version": "1.2.0",
   "minAtomdVersion": "1.7.0",
-  "description": "Rex: the terminal's own look, a light grey window with rounded page cards.",
+  "description": {
+    "en": "Rex: the terminal's own look, a frosted window with rounded page cards.",
+    "zh-CN": "Rex 终端的样子：磨砂窗口，圆角页面卡片。",
+    "zh-TW": "Rex 終端機的樣子：磨砂視窗，圓角頁面卡片。"
+  },
   "author": "atomd",
   "api": 1,
   "contributes": {
